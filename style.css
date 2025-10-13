@@ -3,17 +3,22 @@
     padding:0;
     box-sizing:border-box;
 }
-html,body{
+html{
+    font-size: 62.5%;
+}
+body{
     height:100;
     width:100%;
     background-color: whitesmoke;
     font-family:  arial, sans-serif;
-    font-size: 16px;
+    font-size: 1.6rem;
     font-weight: 100;
+    margin: 0 auto;
+    max-width: 1200px;
 }
 div{
-    padding: 50px;
-    padding: 50px;
+    padding: 5rem;
+    padding: 5rem;
 }
 .top, footer{
     background-color: black;
@@ -23,18 +28,18 @@ div{
 }
 
 h1, h2{
-    margin-bottom: 20px;
+    margin-bottom: 2rem;
     text-transform: uppercase;
-    font-size: 28px;
+    font-size: 2.8rem;
     font-weight: 700;
     font-family: helvetica, sans-serif;
 }
 .divs-body{
-    margin-left: 100px;
-    margin-right: 100px;
+    margin-left: 10rem;
+    margin-right: 10rem;
     text-align: center;
-    margin-top: 20px;
-    margin-bottom: 20px;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
 }
 .about{
     background-color: white;
@@ -58,20 +63,16 @@ h1, h2{
 
 footer{
     font-weight: 100;
-    padding-top: 20px;
-    padding-bottom: 20px;
-    font-size: 12px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    font-size: 1.2rem;
 }
 .gap{
-    /* margin: 8px; */
-    margin-left: 15%;
-    margin-right: 15%;
-    margin-top: 10px;
-    margin-bottom: 10px;
+    margin: 0.3rem 1rem;
 }
 h3, .para-bg{
     background-color: white;
-    padding: 10px;
+    padding: 1rem;
     /* margin: 8px; */
 }
 h3{
@@ -88,4 +89,20 @@ h3{
 }
 .cap{
     text-transform: capitalize;
+}
+@media (max-width:62.5%){
+    html{
+        font-size: 50%;
+    }
+}
+@media (max-width:31.25%){
+    html{
+        font-size: 37.5%;
+         width: 100%;
+    }
+    div, .divs-body, h1, h2, h3, .para-bg, .gap, body, .top{
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
 }
